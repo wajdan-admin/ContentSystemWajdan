@@ -108,3 +108,10 @@ the runtime, the body is 71%.
 **Format:** off camera voice prompts, on camera grades S to F, one sentence each. 7 items in 26s
 **Mechanic:** the scale needs no setup, every item resolves in 3s, contrarian grades are the spikes
 **Status:** `analysed` · `built` · scripts/LOCKED-tier-list.md, PDF in deliverables/
+
+### 2026-12-02 · @iammadisonswamy · what happens when you hire me
+**Link:** sent as a file, no URL captured
+**Why:** "see why this one works and how we can make this for wajdan, something like Lyla making it"
+**Format:** process reel in named phases, 87s, 35 shots, voiceover thin and footage doing the work
+**Mechanic:** every claim shown as real footage rather than stated. Proof is a client dashboard frame
+**Status:** `analysed` · draft at scripts/drafts/UNLOCKED-what-happens-when-you-hire-us.md, blocked on footage. Added craft principle 9

@@ -169,3 +169,39 @@ A 124x spread on the same four words.
 
 **Test before writing the body:** could a competitor put their name on this opening line? If yes,
 it is a container with nothing in it. Same test as the headline rule.
+
+## 9. A mechanism reel only works when every claim is shown, not said
+
+**Source:** @iammadisonswamy, "what happens when you hire me", 87 seconds, 35 distinct shots.
+
+Principle 6 says subject beats mechanism, and Wajdan has twice been burned writing system
+explainers. This reel is a pure mechanism reel and it works, so the rule needs refining rather
+than discarding.
+
+What makes the difference is that she never explains anything. She shows it.
+
+| Claim | How it appears |
+|---|---|
+| We plan your offer | Screen recording of the actual Notion board, Brand Mission and Offer Breakdown |
+| We write the scripts | Sticky notes reading HOOK and IDEA on a desk |
+| We film it | Her husband behind three cameras, the lighting rig going up |
+| We edit it | Premiere timeline scrubbing, audio waveform |
+| It works | A dashboard for a named client climbing 7,744 to 180,000 average views |
+| Other people trust us | Ten real client faces in their own rooms, cut in throughout |
+
+The voiceover is thin on purpose. Footage carries the weight. A system explainer fails when the
+words do the claiming; it works when the words are captions on evidence.
+
+**Other things it does right:**
+
+- **Named phases.** PHASE 1 and PHASE 2 appear as full screen red text. That is a spine, and it
+  stacks mini peaks the way principle 1 asks for.
+- **The frame is "hire me", not "our system".** One is about what the viewer gets. The other is
+  about us. Same content, opposite altitude.
+- **Proof is a single frame, not a sentence.** The climbing chart does more than any claim could.
+- **Average shot length about 2.5 seconds.** Nothing is on screen long enough to get boring.
+- **87 seconds.** Confirms the corrected length finding: organic education runs long.
+
+**The trap.** Wajdan cannot copy this without the footage. Shot without real screen recordings and
+real client faces, it collapses straight back into the system explainer that has already failed
+twice here. The format is not the script. The format is the archive.
