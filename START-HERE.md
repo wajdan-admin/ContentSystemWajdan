@@ -64,6 +64,23 @@ monitoring at a few cents a month.
 
 ---
 
+## If you are building a system for a CLIENT
+
+Different from a second Wajdan system. The method travels, Wajdan's identity does not.
+
+**Copy:** `research/craft.md`, `research/WORKFLOW.md`, `research/formats.md`, and
+`templates/brand-template.md`.
+
+**Do not copy:** `research/brand.md`. That is Wajdan. Fill in the template for the client instead,
+and do it before any research runs.
+
+**Do not copy:** `creators.md`, `swipe-file.md`, `scripts/`, `deliverables/`, `meta-swipe.md`.
+
+Then run Path D discovery for the client's niche. A client in a different category shares nothing
+with the consultancy research except the method.
+
+---
+
 ## Starting `CreatorSystemWajdan`, step by step
 
 A second system that is still Wajdan, for example a creator or personal account rather than the
