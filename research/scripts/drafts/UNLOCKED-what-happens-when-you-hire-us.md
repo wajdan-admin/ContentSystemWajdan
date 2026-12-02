@@ -1,68 +1,79 @@
 # Draft: what happens when you hire us
-**Modelled on:** @iammadisonswamy, "what happens when you hire me", 87s, 35 shots.
-**Presenter:** Lyla, not Wajahat.
-**Status:** blocked on footage, not on script. Read the bottom section before shooting.
-
-**Hook, spoken and on screen at 0:00:** What happens when you hire us.
-**Title card at about 0:03:** CLIENT ACQUISITION · Lyla, Wajdan
+**Modelled on:** @iammadisonswamy, "what happens when you hire me", 87s video, 83s of speech, 35 shots.
+**Presenter:** Lyla.
+**Structure source:** full transcript taken and matched. See craft principle 10 for why the
+sentences are long rather than short.
 
 ---
 
-## PHASE 1 · Before we spend a dollar
+## The script
 
-| Line | On screen |
-|---|---|
-| We do not touch your ad account in the first week. | Lyla to camera |
-| First we work out who actually buys from you. | The offer document being filled in |
-| Then we read every ad your competitors are running. | Meta Ad Library, scrolling live |
-| Most of them are running the same one. That is the opening. | Three near identical competitor ads side by side |
+Here's what happens when you hire us to fill your calendar.
 
-## PHASE 2 · The machine
+First, you'll fill out an onboarding form with the core details of your business, and then you
+begin phase one, where we get on a call in your first week and go through your offer line by line.
 
-| Line | On screen |
-|---|---|
-| Ads bring the stranger. The machine decides who is worth your time. | Ads Manager build |
-| There is a form that asks the uncomfortable questions. | The form, budget field visible |
-| A text lands before they close the tab. | A phone, the message arriving |
-| The call is booked while they still care. | Calendar slot filling |
+While that is happening, my research team goes through Amazon reviews, Google reviews, Reddit and
+anywhere else your buyers complain in public, and pulls out the top ten objections in your niche,
+so your offer answers all ten before anyone has to ask.
 
-## PHASE 3 · What you actually see
+Nothing moves until that is done. No ad account gets touched until we know who your ideal client
+is and what we are putting in front of them.
 
-| Line | On screen |
-|---|---|
-| You do not watch any of this. | Lyla to camera |
-| You open your calendar and it is full. | Calendar week view, booked |
-| Everyone on it already knows your price. | Dashboard, cost per booked call falling |
+After that, my team spends over ten hours pulling every ad your competitors are running out of the
+Meta Ad Library, and the ones they have been paying to run for months are the ones we build from.
 
-**CTA:** Comment MACHINE and I will send you the build we ran for a firm in Dubai.
+Then you begin phase two, where we build the machine: the ads with foreign actors, a custom
+landing page, and a form that asks about budget and timeline, so the people who book are people
+who can actually buy.
+
+While that is being built, we set up the part most firms skip. You get a CRM, a follow up system,
+and an AI chatbot that qualifies leads and books them at two in the morning on a Sunday while your
+team is asleep, so nothing sits in an inbox waiting for somebody to notice it.
+
+Once it is live, you begin phase three, and the only thing left for you to do is show up to the
+calls.
+
+From there, my team records what every lead cost and which ad it came from inside a dashboard we
+build for you, so you always know where your money is going.
+
+And once the qualified calls start landing, I'll give you the exact blueprint we use to turn them
+into profit.
+
+Interested? Comment BUILD and I'll send you more info.
 
 ---
 
-## The footage list. This is the whole job.
+## Runtime
 
-The script is the easy half. Without these the reel becomes a system explainer, which is the
-lowest performing thing this account has ever posted. Nothing here needs buying.
+About 325 words. At reel pace that is 105 to 110 seconds. Madison's is 83 seconds of speech.
 
-1. Screen recording of the offer document being filled in
-2. Screen recording of the Meta Ad Library, scrolling a competitor's active ads
-3. Screen recording of Ads Manager during a build
-4. Screen recording of the qualification form, budget question visible
-5. A phone filming the confirmation text arriving
-6. Screen recording of a calendar week filling up
-7. A results dashboard with a line going up over time
-8. Two or three client faces, even thirty frames each
+To get to 90 seconds, cut the ICP paragraph and the closing blueprint paragraph. Both are good
+lines, neither is load bearing.
 
-**On the proof frame.** Madison's strongest single frame is a named client's chart climbing from
-7,744 to 180,000. Wajdan's equivalent is the $240,000 figure, and it must be shown as a screen
-with the three month window visible rather than spoken, because spoken it sounds like a monthly
-number. Hainan Corporate Services cannot be named until they approve it.
+## Footage, phase by phase
+
+Every line above needs something behind it. Nothing here costs money.
+
+| Line | Shot |
+|---|---|
+| Onboarding form | The form itself being filled in |
+| Offer call | A call recording, faces blurred |
+| Reviews research | Scrolling Amazon and Google reviews, a Reddit thread |
+| Top ten objections | A document listing them |
+| Competitor ads | Meta Ad Library, scrolling live ads |
+| Build the machine | Ads Manager, the landing page, the form with the budget field |
+| CRM and chatbot | The automation flow, a phone showing a reply arriving at night |
+| Show up to the calls | A calendar week filling |
+| Dashboard | Cost per booked call, the line moving |
 
 ## Notes
 
-**Phases are the spine.** Full screen text, red, one frame. They tell the viewer where they are and
-they create the mini peaks.
+**Phases are on screen as full screen text.** PHASE ONE, PHASE TWO, PHASE THREE. Red, one frame
+each. They are the spine.
 
-**Keep the voiceover thin.** Every line above is a caption on something the viewer is already
-looking at. If a line has no footage behind it, cut the line rather than find the footage later.
+**The foreign actors line is the differentiator.** No other line in the script is something a
+competitor cannot also say. Make sure there is footage behind it.
 
-**Runtime:** 80 to 90 seconds. Long is correct for this format.
+**The chatbot line is the one people will comment on.** Booking at two in the morning on a Sunday
+is the concrete image in the whole reel. If anything gets a reaction, it is that.

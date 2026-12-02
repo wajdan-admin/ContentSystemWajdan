@@ -205,3 +205,34 @@ words do the claiming; it works when the words are captions on evidence.
 **The trap.** Wajdan cannot copy this without the footage. Shot without real screen recordings and
 real client faces, it collapses straight back into the system explainer that has already failed
 twice here. The format is not the script. The format is the archive.
+
+## 10. In a long process reel, time connectives carry comprehension, not short sentences
+
+**Source:** @iammadisonswamy, "what happens when you hire me". Full transcript taken.
+
+Her sentences average about 25 words. They are long, they carry subordinate clauses, and they are
+still effortless to follow. The reason is that almost every one opens with a marker of when:
+
+> First ... And then ... Within your first week ... In the meantime ... After that ... While your
+> scripts are written ... So when ... Once you finish ... From there ... Now ... As you grow
+
+The viewer is never lost, because each sentence says where it sits on a timeline before it says
+anything else.
+
+**This reverses the usual instinct.** Short sentences are right for a 30 second argument reel,
+where each line is a separate hit. In a 90 second process reel short sentences make things worse,
+because a list of disconnected statements gives the viewer nothing to hold on to. The chronology
+is the structure.
+
+**Also from the same transcript:**
+
+- **Written entirely in "you".** "You'll be given", "you begin", "I will hand you". Never "we do"
+  as the subject of the sentence. The agency is the object of the client's experience.
+- **Numbers everywhere.** Over 10 hours per week. Five to 10 viral videos. 20 scripts. Three
+  phases. Specifics are what stop a process sounding generic.
+- **The CTA is two sentences.** "Interested? Comment ONYX and I'll send you more info." No pitch,
+  no summary, no recap of the offer.
+
+**Test:** read the script and strike out every time marker. If what remains is hard to follow, the
+connectives were doing the work and the script is correct. If it reads fine without them, the
+sentences are probably too short for the format.
