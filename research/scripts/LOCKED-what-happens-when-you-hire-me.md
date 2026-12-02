@@ -1,4 +1,6 @@
-# Draft: what happens when you hire us
+# LOCKED: what happens when you hire me
+**PDF:** deliverables/Wajdan_Reel_What_Happens_When_You_Hire_Me.pdf
+**Optional lines, shown in red in the PDF:** "Nothing moves until that is done." · "to run" · "so nothing sits in an inbox waiting for somebody to notice it."
 **Modelled on:** @iammadisonswamy, "what happens when you hire me", 87s video, 83s of speech, 35 shots.
 **Presenter:** Lyla.
 **Structure source:** full transcript taken and matched. See craft principle 10 for why the

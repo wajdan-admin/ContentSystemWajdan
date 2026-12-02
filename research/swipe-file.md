@@ -114,4 +114,4 @@ the runtime, the body is 71%.
 **Why:** "see why this one works and how we can make this for wajdan, something like Lyla making it"
 **Format:** process reel in named phases, 87s, 35 shots, voiceover thin and footage doing the work
 **Mechanic:** every claim shown as real footage rather than stated. Proof is a client dashboard frame
-**Status:** `analysed` · draft at scripts/drafts/UNLOCKED-what-happens-when-you-hire-us.md, blocked on footage. Added craft principle 9
+**Status:** `analysed` · `built` · scripts/LOCKED-what-happens-when-you-hire-me.md, PDF in deliverables/. Still blocked on footage. Added craft principle 9
