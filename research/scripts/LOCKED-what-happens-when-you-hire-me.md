@@ -34,8 +34,8 @@ While that is being built, we set up the part most firms skip. You get a CRM, a 
 and an AI chatbot that qualifies leads and books them on a Sunday while your team is asleep, so
 nothing sits in an inbox waiting for somebody to notice it.
 
-Once it is live, you begin phase three, and the only thing left for you to do is show up to the
-calls.
+All of that takes three weeks. On week four your marketing goes live, you begin phase three, and
+the only thing left for you to do is show up to the calls.
 
 From there, we build you a custom dashboard that records what every lead cost and which ad it came
 from, so you always know where your money is going.
@@ -49,7 +49,7 @@ Sound interesting? Comment BUILD and I'll send you more info.
 
 ## Runtime
 
-About 330 words. At reel pace that is 105 to 110 seconds. Madison's is 83 seconds of speech.
+About 340 words. At reel pace that is 108 to 113 seconds. Madison's is 83 seconds of speech.
 
 To get to 90 seconds, cut the ICP paragraph and the dashboard paragraph. Both are good lines,
 neither is load bearing. Do not cut the closing thesis line.
@@ -81,6 +81,10 @@ could not also say. Make sure there is footage behind it.
 
 **The chatbot line is the one people will comment on.** Booking on a Sunday while your team is
 asleep is the concrete image in the whole reel. If anything gets a reaction, it is that.
+
+**Three weeks is a promise, not a line.** The moment this reel is posted, three weeks becomes the
+delivery standard every new client measures against. Confirm with the team that it is achievable
+before shooting, and change the number rather than the sentence if it is not.
 
 **The closing line is the thesis.** "None of this was ever about getting you more leads" is the
 same position as the tier list reel, arriving at the end of a process reel instead of the start of
