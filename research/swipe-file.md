@@ -115,3 +115,10 @@ the runtime, the body is 71%.
 **Format:** process reel in named phases, 87s, 35 shots, voiceover thin and footage doing the work
 **Mechanic:** every claim shown as real footage rather than stated. Proof is a client dashboard frame
 **Status:** `analysed` · `built` · scripts/LOCKED-what-happens-when-you-hire-me.md, PDF in deliverables/. Still blocked on footage. Added craft principle 9
+
+### 2026-12-05 · 10 hooks that always work
+**Link:** https://www.instagram.com/reel/Df_UmwAAULM/
+**Why:** "this reel contains top performing hooks, give these and see how they work as template"
+**Format:** numbered grid preview at 0:00, then rapid list, 27s, CTA Comment HOOKS
+**Mechanic:** the grid shows the length of the list before the viewer decides whether to stay
+**Status:** `analysed` · ten containers added to hooks.md with Wajdan fills. No script built

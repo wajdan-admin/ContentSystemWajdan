@@ -27,6 +27,39 @@
 | I made $250,000 from my first launch | I made [exact amount] from [specific first thing] | 1.5M |
 | Codie Sanchez is a $10k workflow | [Named person] is a [$ amount] [thing] | 994K |
 
+## Container hooks, with Wajdan fills
+
+**Source:** [10 hooks that always work](https://www.instagram.com/reel/Df_UmwAAULM/) · 27s · creator
+lists ten openings with X and Y placeholders, CTA is Comment HOOKS.
+
+These are containers, not hooks. They carry no information on their own. They work only when what
+follows is specific, which is why the same construction has produced a 124x spread.
+
+| Container | Filled for Wajdan |
+|---|---|
+| I probably shouldn't be sharing this. | I probably shouldn't be sharing what we charge per booked call. |
+| I can't stop thinking about X. | I can't stop thinking about the firm that ignored forty leads last month. |
+| I nearly deleted this video. | Use as is. |
+| Why does everyone find X so hard? | Why does every firm find follow up so hard? |
+| This is costing you money. | Your booking form is costing you money. |
+| X was going perfectly until Y happened. | The campaign was going perfectly until we looked at who was actually booking. |
+| This was never meant to be public. | This was never meant to leave the client call. |
+| Everything I believed about X changed when Y happened. | Everything I believed about lead generation changed when we started charging per booked call. |
+| NOBODY talks about this. | Nobody talks about what happens to a lead after ten at night. |
+| The real reason most people struggle with X is | The real reason most firms struggle with ads is the twenty minutes after the click. |
+
+**Four of the ten are pure curiosity with nothing behind them:** shouldn't be sharing, nearly
+deleted, never meant to be public, nobody talks about this. They pull views from anyone, which is
+the wrong trade for a B2B account that needs forty right people rather than forty thousand wrong
+ones.
+
+**The four worth using** are the ones that can carry a specific claim in the same breath: this is
+costing you money, the real reason, everything I believed changed, going perfectly until.
+
+**The format is worth more than the hooks.** A numbered grid of all ten appears at 0:00 before
+anything is said. The viewer sees the length of the list before deciding to stay, which removes
+the reason to swipe. That device transfers to any list reel.
+
 ## Rules that apply to all of them
 
 Hook lands at 0:00. No logo, no intro, no music ramp.
